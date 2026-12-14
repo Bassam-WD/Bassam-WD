@@ -69,8 +69,3 @@ A food ordering app with a live cart, a checkout flow with form validation, and 
 **Also:** shadcn/ui · RxJS · Mongoose · REST APIs · JWT · bcrypt · Multer
 
 ---
-
-## 🔭 Currently
-
-- 🚧 Building my new portfolio website
-- 🛒 Adding online payments and cloud image storage to MyStore

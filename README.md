@@ -60,7 +60,7 @@ A food ordering app with a live cart, a checkout flow with form validation, and 
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,tailwind,figma&perline=7" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,tailwind,figma&perline=9" alt="Frontend" />
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vite,vercel,postman&perline=9" alt="Backend and tools" />

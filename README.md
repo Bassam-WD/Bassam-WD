@@ -63,7 +63,7 @@ A food ordering app with a live cart, a checkout flow with form validation, and 
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,tailwind&perline=7" alt="Frontend" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vite,vercel,postman&perline=8" alt="Backend and tools" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vite,vercel,postman,figma&perline=9" alt="Backend and tools" />
 </p>
 
 **Also:** shadcn/ui · RxJS · Mongoose · REST APIs · JWT · bcrypt · Multer
